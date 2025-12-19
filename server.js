@@ -6,6 +6,7 @@ require('dotenv').config();
 const authRoutes = require('./routes/auth');
 const productRoutes = require('./routes/products');
 const equipmentRoutes = require('./routes/equipment');
+const equipmentRoutes = require('./routes/equipment');
 
 const app = express();
 
